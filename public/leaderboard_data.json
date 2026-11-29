@@ -103,7 +103,7 @@
     "35272": 306123,
     "35288": 4259404,
     "35296": 467770,
-    "35326": 1932063,
+    "35326": 1960836,
     "35337": 301830,
     "35349": 8956,
     "35350": 920042,
@@ -6357,7 +6357,7 @@
       "message_enabled": true
     },
     "35326": {
-      "total_flight_duration": 1932063,
+      "total_flight_duration": 1960836,
       "total_free_distance": 27439.62,
       "avg_speed": 58.59,
       "flight_count": 165,
@@ -54420,6 +54420,6 @@
     "silverCalendarYear": 2026,
     "dataThroughDate": "2026-11-15",
     "freeSeasonLabel": "Oct 1, 2026 - Sept 30, 2027",
-    "generatedAt": "2026-11-28T11:16:27.568Z"
+    "generatedAt": "2026-11-29T13:00:34.779Z"
   }
 }
